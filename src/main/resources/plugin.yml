@@ -1,0 +1,63 @@
+name: NeoraxBoxPvP
+version: 1.0.0
+main: me.aternos.neoraxmc.NeoraxBoxPvP
+api-version: '1.21'
+author: neoraxMC.aternos.me
+description: Kompletny plugin All-In-One na serwer BoxPvP (AntyLogout, Sprawdzanie, Vouchery, Kody, Zetony, Otchlan, Zrzuty, Czat, Nagroda, Klany, Topka, AutoMsg, Pomoc, Duel, Kosz, Kopalnia)
+commands:
+  sprawdz:
+    description: Wzywa gracza do sprawdzania
+  ustawsprawdzanie:
+    description: Ustawia klatke sprawdzania
+  czysty:
+    description: Konczy sprawdzanie
+  cheater:
+    description: Banuje gracza za cheaty
+  przyznajesie:
+    description: Przyznanie sie podczas sprawdzania
+  voucher:
+    description: Zarzadzanie voucherami na rangi
+  kod:
+    description: Odbiera kod promocyjny
+  kodadmin:
+    description: Zarzadzanie kodami
+  zeton:
+    aliases: [zetony]
+    description: Sklep i system zetonow
+  otchlan:
+    description: Otwiera otchlan serwerowa
+  zrzut:
+    description: Zrzuty zaopatrzenia na strefie PvP
+  cc:
+    description: Czysci czat
+  chat:
+    description: Zarzadzanie czatem
+  nagroda:
+    aliases: [dc, discord]
+    description: Darmowa nagroda za Discorda
+  klan:
+    description: System klanow
+  kc:
+    description: Czat klanowy
+  topka:
+    aliases: [top, top10]
+    description: Topka zabojstw i smierci
+  staty:
+    aliases: [kd, stats]
+    description: Statystyki gracza
+  automsg:
+    description: Auto-wiadomosci na czacie
+  pomoc:
+    aliases: [help, komendy]
+    description: Menu pomocy w GUI
+  duel:
+    aliases: [1v1]
+    description: Pojedynki 1v1
+  dueladmin:
+    description: Konfiguracja areny 1v1
+  kosz:
+    aliases: [trash]
+    description: Kosz serwerowy
+  kopalniabuduj:
+    aliases: [kbuduj]
+    description: Tryb budowania w kopalni

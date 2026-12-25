@@ -1,0 +1,28 @@
+# ========================================================
+#  PRAWA AUTORSKIE (C) 2026 neoraxMC.aternos.me
+#  Konfiguracja glowna pluginu NeoraxBoxPvP (All-in-One)
+# ========================================================
+ustawienia:
+  nazwa-serwera: "&4&lNEORAX&f&lMC.ATERNOS.ME"
+  discord-link: "discord.gg/neoraxmc"
+  swiat-gry: "world"
+
+antylogout:
+  czas-sekundy: 20
+  dozwolone-komendy:
+    - "msg"
+    - "r"
+    - "helpop"
+    - "regulamin"
+
+sprawdzanie:
+  czas-ban-cheaty: "30d"
+  czas-ban-przyznanie: "7d"
+
+zetony:
+  za-killa: 5
+  szansa-kopanie-procent: 15
+
+kopalnia:
+  czas-regeneracji-sekundy: 5
+  auto-ekwipunek: true
